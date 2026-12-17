@@ -20,6 +20,12 @@
       "confirmed": true,
       "id": "",
       "slot": "2026-11-12T12:00"
+    },
+    {
+      "booked_at": "2026-12-17T12:01:34",
+      "confirmed": false,
+      "id": "",
+      "slot": "2027-01-06T12:00"
     }
   ],
   "failed": {
@@ -44,7 +50,7 @@
       "version": 4
     }
   },
-  "last_check": "2026-12-17T01:38:23",
+  "last_check": "2026-12-17T12:01:40",
   "matches": 0,
   "passes": 76
 }
