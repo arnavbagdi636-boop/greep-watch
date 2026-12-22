@@ -21,12 +21,6 @@
       "confirmed": true,
       "id": "",
       "slot": "2026-11-12T12:00"
-    },
-    {
-      "booked_at": "2026-12-22T12:03:25",
-      "confirmed": false,
-      "id": "",
-      "slot": "2027-01-11T12:00"
     }
   ],
   "failed": {
@@ -59,9 +53,14 @@
       "at": "2026-12-17T12:01:34",
       "error": "HTTP 400: { \"error\": \"Status(StatusCode=\\\"InvalidArgument\\\", Detail=\\\"Custom question is missing required question or answer\\\")\", \"code\": 3, \"message\": \"Status(StatusCode=\\\"InvalidArgument\\\", Detail=\\",
       "version": 4
+    },
+    "2027-01-11T12:00": {
+      "at": "2026-12-22T12:03:25",
+      "error": "HTTP 400: { \"error\": \"Status(StatusCode=\\\"InvalidArgument\\\", Detail=\\\"Custom question is missing required question or answer\\\")\", \"code\": 3, \"message\": \"Status(StatusCode=\\\"InvalidArgument\\\", Detail=\\",
+      "version": 4
     }
   },
-  "last_check": "2026-12-22T12:03:33",
+  "last_check": "2026-12-22T12:03:34",
   "matches": 0,
   "passes": 74
 }
